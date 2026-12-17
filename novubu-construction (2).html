@@ -68,23 +68,12 @@
       font-weight: 850;
       letter-spacing: -.04em;
     }
-
-    .brand-mark {
-      display: inline-grid;
-      place-items: center;
-      flex: 0 0 42px;
-      width: 42px;
-      height: 42px;
-      border-radius: 11px;
-      background: var(--dark);
-      color: var(--lime);
-    }
-
-    .brand-mark svg {
+    .brand-logo {
       display: block;
-      width: 27px;
-      height: 27px;
+      width: 190px;
+      height: auto;
     }
+
 
     .nav-links {
       display: flex;
@@ -393,23 +382,10 @@
 
   <header>
     <nav class="wrap" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Novubu Construction home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 14.5 16 5l12 9.5"
-                  stroke="currentColor" stroke-width="2.6"
-                  stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M7.5 14v13h17V14"
-                  stroke="currentColor" stroke-width="2.6"
-                  stroke-linejoin="round"/>
-            <path d="M13 27v-8h6v8"
-                  stroke="currentColor" stroke-width="2.2"
-                  stroke-linejoin="round"/>
-            <path d="M11 16h2M19 16h2"
-                  stroke="#D4E59B" stroke-width="2"
-                  stroke-linecap="round"/>
-          </svg>
-        </span>
+       <a class="brand" href="#home" aria-label="Novubu Construction home">
+  <img class="brand-logo" src="novubu-logo.svg" alt="Novubu Construction">
+</a>
+
         <span>Novubu Construction</span>
       </a>
 
