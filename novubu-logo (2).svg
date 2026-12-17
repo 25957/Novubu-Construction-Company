@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 930" role="img" aria-labelledby="title">
+  <title id="title">Novubu Construction</title>
+
+  <!-- Orange interlocking form -->
+  <path
+    d="M775 145H350
+       C278 145 238 185 238 257V373
+       C238 445 278 485 350 485H638"
+    fill="none"
+    stroke="#FF9200"
+    stroke-width="74"
+    stroke-linecap="butt"
+    stroke-linejoin="round"/>
+  <circle cx="690" cy="427" r="76" fill="#FF9200"/>
+  <circle cx="690" cy="427" r="31" fill="#FFFFFF"/>
+
+  <!-- Navy interlocking form -->
+  <path
+    d="M420 220H826
+       C900 220 940 260 940 333V405
+       C940 478 900 518 826 518H330"
+    fill="none"
+    stroke="#263650"
+    stroke-width="74"
+    stroke-linecap="butt"
+    stroke-linejoin="round"/>
+  <circle cx="420" cy="260" r="76" fill="#263650"/>
+  <circle cx="420" cy="260" r="31" fill="#FFFFFF"/>
+  <path d="M384 314H456V348H384Z" fill="#263650"/>
+
+  <!-- Wordmark -->
+  <text
+    x="550" y="738"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="112"
+    font-weight="700"
+    letter-spacing="2"
+    fill="#263650">NOVUBU</text>
+  <text
+    x="550" y="812"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="34"
+    font-weight="400"
+    letter-spacing="14"
+    fill="#E19A32">CONSTRUCTION</text>
+</svg>
