@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" role="img" aria-labelledby="title desc">
+  <title id="title">Novubu Construction</title>
+  <desc id="desc">An orange and navy interlocking emblem above the Novubu Construction wordmark.</desc>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="13">
+    <!-- Orange link -->
+    <path d="M195 75h-48a30 30 0 0 0 0 60h60a30 30 0 0 0 30-30"
+          stroke="#D49A43"/>
+    <!-- Navy link -->
+    <path d="M325 75h48a30 30 0 0 1 0 60h-60a30 30 0 0 1-30-30"
+          stroke="#17283C"/>
+    <!-- Interlocking centre detail -->
+    <path d="M220 90h80a15 15 0 0 1 0 30h-80a15 15 0 0 1 0-30z"
+          stroke="#17283C"/>
+    <path d="M240 105h40" stroke="#D49A43"/>
+  </g>
+
+  <text x="260" y="174"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="25"
+        font-weight="800"
+        letter-spacing="3"
+        fill="#17283C">NOVUBU</text>
+  <text x="260" y="198"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="13"
+        font-weight="700"
+        letter-spacing="4"
+        fill="#59616A">CONSTRUCTION</text>
+</svg>
