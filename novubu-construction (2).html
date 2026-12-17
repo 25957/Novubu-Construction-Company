@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Novubu Construction in Mtubatuba to discuss your project and request a quote.">
+  <title>Novubu Construction | Mtubatuba</title>
+  <style>
+    :root {
+      --green: #245a43;
+      --dark: #173d2d;
+      --lime: #d4e59b;
+      --cream: #f6f5ef;
+      --ink: #17221d;
+      --muted: #647169;
+      --line: #e2e7df;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); line-height: 1.6; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 36px)); margin: auto; }
+
+    .topbar {
+      background: var(--dark);
+      color: white;
+      font-size: .9rem;
+    }
+
+    .topbar-inner {
+      min-height: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .topbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: white;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-size: 1.18rem;
+      font-weight: 850;
+      letter-spacing: -.04em;
+    }
+
+    .brand-mark {
+      display: inline-grid;
+      place-items: center;
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: var(--dark);
+      color: var(--lime);
+    }
+
+    .brand-mark svg {
+      display: block;
+      width: 27px;
+      height: 27px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 650;
+    }
+
+    .button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 12px 18px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--green);
+      color: white;
+      text-decoration: none;
+      font: inherit;
+      font-weight: 750;
+      cursor: pointer;
+    }
+
+    .button:hover { background: var(--dark); }
+
+    .button.outline {
+      background: transparent;
+      color: var(--dark);
+      border: 1px solid #9cac9e;
+    }
+
+    .hero { background: var(--cream); }
+
+    .hero-grid {
+      min-height: 510px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 42px;
+      padding-top: 48px;
+      padding-bottom: 48px;
+    }
+
+    .eyebrow {
+      color: var(--green);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .78rem;
+      font-weight: 800;
+    }
+
+    h1 {
+      margin: 14px 0;
+      font-size: clamp(2.7rem, 6vw, 4.8rem);
+      letter-spacing: -.06em;
+      line-height: 1;
+    }
+
+    h1 span { color: var(--green); }
+
+    .hero-copy {
+      max-width: 520px;
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: 370px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 16px 45px #17221d22;
+    }
+
+    .rating {
+      margin-top: 22px;
+      color: var(--muted);
+    }
+
+    .stars {
+      color: #d28a22;
+      letter-spacing: 2px;
+    }
+
+    section { padding: 76px 0; }
+
+    .section-head {
+      max-width: 680px;
+      margin: 0 auto 34px;
+      text-align: center;
+    }
+
+    h2 {
+      margin: 10px 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: -.05em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .info-card {
+      padding: 23px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    .info-card h3 { margin: 0 0 6px; }
+    .info-card p { margin: 0; color: var(--muted); }
+
+    .gallery { background: var(--cream); }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .photo-card {
+      overflow: hidden;
+      border-radius: 13px;
+      background: white;
+      box-shadow: 0 8px 24px #17221d12;
+    }
+
+    .photo-card img {
+      display: block;
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .photo-card figcaption {
+      padding: 14px 17px;
+      font-weight: 700;
+    }
+
+    figure { margin: 0; }
+
+    .contact {
+      background: var(--dark);
+      color: white;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 45px;
+      align-items: start;
+    }
+
+    .contact .eyebrow { color: var(--lime); }
+
+    .contact h2 {
+      font-size: clamp(2.2rem, 4.5vw, 3.3rem);
+    }
+
+    .contact-intro,
+    .contact-details {
+      color: #d4dfd6;
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .contact-details a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .form-card {
+      padding: 26px;
+      border-radius: 14px;
+      background: white;
+      color: var(--ink);
+    }
+
+    .form-card h3 {
+      margin: 0;
+      font-size: 1.35rem;
+    }
+
+    .form-card > p {
+      margin: 4px 0 18px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field.full { grid-column: 1 / -1; }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: .88rem;
+      font-weight: 700;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #d5ddd6;
+      border-radius: 7px;
+      background: white;
+      color: var(--ink);
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-card button {
+      width: 100%;
+      margin-top: 15px;
+    }
+
+    .form-card .form-note {
+      font-size: .79rem;
+    }
+
+    #result {
+      display: none;
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 8px;
+      background: #edf3e4;
+      white-space: pre-wrap;
+      font-size: .9rem;
+    }
+
+    footer {
+      padding: 22px 0;
+      background: #102c20;
+      color: #d4dfd6;
+      font-size: .88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 760px) {
+      .topbar-inner { justify-content: center; }
+      .topbar-inner span { display: none; }
+      nav { height: 64px; }
+      .nav-links { gap: 0; }
+      .nav-links a:not(.button) { display: none; }
+      .nav-links .button { padding: 10px 13px; }
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero-photo { height: 300px; }
+      .info-grid { grid-template-columns: 1fr; }
+      .photo-grid { grid-template-columns: 1fr 1fr; }
+      section { padding: 60px 0; }
+    }
+
+    @media (max-width: 480px) {
+      .brand { font-size: 1rem; }
+      .brand-mark { flex-basis: 38px; width: 38px; height: 38px; }
+      .photo-grid, .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .photo-card img { height: 230px; }
+      .hero-photo { height: 250px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span>Construction company based in Mtubatuba</span>
+      <a href="tel:+27355500592">Call Novubu Construction: 035 550 0592</a>
+    </div>
+  </div>
+
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Novubu Construction home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 14.5 16 5l12 9.5"
+                  stroke="currentColor" stroke-width="2.6"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M7.5 14v13h17V14"
+                  stroke="currentColor" stroke-width="2.6"
+                  stroke-linejoin="round"/>
+            <path d="M13 27v-8h6v8"
+                  stroke="currentColor" stroke-width="2.2"
+                  stroke-linejoin="round"/>
+            <path d="M11 16h2M19 16h2"
+                  stroke="#D4E59B" stroke-width="2"
+                  stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Novubu Construction</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#photos">Our photos</a>
+        <a class="button" href="#contact">Request a quote</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Mtubatuba, South Africa</span>
+          <h1>Let’s build something <span>solid.</span></h1>
+          <p class="hero-copy">
+            Planning a construction project? Contact Novubu Construction
+            to discuss what you need and request a quote.
+          </p>
+          <div class="actions">
+            <a class="button" href="#contact">Request a quote →</a>
+            <a class="button outline" href="tel:+27355500592">Call 035 550 0592</a>
+          </div>
+          <p class="rating">
+            <span class="stars" aria-label="5 stars">★★★★★</span>
+            <strong>4.8 / 5</strong> · 5 reviews
+          </p>
+        </div>
+        <img
+          class="hero-photo"
+          src="novubu-equipment.jpg"
+          alt="Novubu company vehicle towing equipment"
+        >
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Start with a conversation.</h2>
+          <p>
+            Tell Novubu Construction a little about your project and get in
+            touch to discuss the next steps.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Based in Mtubatuba</h3>
+            <p>54 Wild Olive, Mtubatuba, 3935.</p>
+          </article>
+          <article class="info-card">
+            <h3>Call the company</h3>
+            <p><a href="tel:+27355500592">035 550 0592</a></p>
+          </article>
+          <article class="info-card">
+            <h3>Customer rating</h3>
+            <p>Rated 4.8 from 5 reviews in the details provided.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="photos">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Novubu Construction</span>
+          <h2>Our team and equipment.</h2>
+          <p>A few photos of the company’s vehicles and equipment.</p>
+        </div>
+
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <img
+              src="novubu-equipment.jpg"
+              alt="Novubu vehicle and equipment trailer"
+              loading="lazy"
+            >
+            <figcaption>Company vehicle and equipment</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img
+              src="novubu-fleet.jpg"
+              alt="Novubu company fleet parked together"
+              loading="lazy"
+            >
+            <figcaption>Novubu fleet</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img
+              src="novubu-vehicles.jpg"
+              alt="Novubu vehicles at a work location"
+              loading="lazy"
+            >
+            <figcaption>Vehicles at a work location</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <span class="eyebrow">Request a quote</span>
+          <h2>Tell us about your project.</h2>
+          <p class="contact-intro">
+            Share a few details, then call the team to discuss your enquiry.
+          </p>
+          <div class="contact-details">
+            <div>☎ &nbsp; <a href="tel:+27355500592">035 550 0592</a></div>
+            <div>⌖ &nbsp; 54 Wild Olive, Mtubatuba, 3935</div>
+            <div>◷ &nbsp; Listed as open until 4:30 pm; public holidays may affect hours.</div>
+          </div>
+        </div>
+
+        <form class="form-card" id="quote-form">
+          <h3>Project enquiry</h3>
+          <p>Fill this in to prepare your enquiry details.</p>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Your name *</label>
+              <input id="name" name="name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="phone">Your phone number *</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+
+            <div class="field full">
+              <label for="type">What do you need help with? *</label>
+              <select id="type" name="type" required>
+                <option value="">Choose a project type</option>
+                <option>New construction</option>
+                <option>Renovation or extension</option>
+                <option>Repairs or maintenance</option>
+                <option>Other / not sure yet</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="location">Project location</label>
+              <input id="location" name="location" placeholder="Town or area">
+            </div>
+
+            <div class="field full">
+              <label for="details">Tell us about the project *</label>
+              <textarea
+                id="details"
+                name="details"
+                required
+                placeholder="What would you like built or improved?"
+              ></textarea>
+            </div>
+          </div>
+
+          <button class="button" type="submit">Prepare my enquiry</button>
+          <p class="form-note">
+            This page does not send or save your information. It prepares the
+            enquiry for you to share when you call.
+          </p>
+          <div id="result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> Novubu Construction</span>
+      <span>Mtubatuba · <a href="tel:+27355500592">035 550 0592</a></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("quote-form").addEventListener("submit", async function (event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+
+      const data = new FormData(this);
+      const enquiry = [
+        "NOVUBU CONSTRUCTION — PROJECT ENQUIRY",
+        "Name: " + data.get("name"),
+        "Phone: " + data.get("phone"),
+        "Project type: " + data.get("type"),
+        "Project location: " + (data.get("location") || "Not provided"),
+        "Details: " + data.get("details")
+      ].join("\n");
+
+      const result = document.getElementById("result");
+      result.textContent =
+        enquiry +
+        "\n\nYour enquiry is ready. Call 035 550 0592 to share it.";
+      result.style.display = "block";
+
+      try {
+        await navigator.clipboard.writeText(enquiry);
+        result.textContent += "\nEnquiry copied to clipboard.";
+      } catch (_) {
+        // The enquiry is still displayed if clipboard access is unavailable.
+      }
+
+      result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  </script>
+</body>
+</html>
